@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+logs/
+archive/
+ozel_veri/
+*.bak
+*.pyc
+data/yuklenen_fiyat.csv
+data/estonia_prices*.csv
+data/test_23_25_ekim.csv
+data/gunluk_fiyat.csv
+data/son_hafta_fiyat.csv
